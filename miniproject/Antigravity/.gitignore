@@ -1,0 +1,55 @@
+# Ignore Environment / Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+# Ignore Python & Backend Build Files
+backend/venv/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+
+# Ignore Next.js / React Frontend Build Files
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.pnp.*
+frontend/.swc/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignore IDE / Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Ignore Docker / Local Database Volumes
+postgres_data/
+
+# Specific Ignore for local AI testing files (if any are saved locally)
+*.pdf
+*.log
